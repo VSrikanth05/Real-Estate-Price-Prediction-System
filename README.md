@@ -26,6 +26,7 @@
  Batch Prediction: The src/predict_unseen.py script loads the saved model (.pkl) and generates prices for completely new cities like Jaipur and Lucknow.
 
  Visualization: The src/visualize_results.py script generates a comparative bar chart to visually inspect the accuracy of the predictions against actual market values.
+ 
 ---
 
 ## Table of Contents
